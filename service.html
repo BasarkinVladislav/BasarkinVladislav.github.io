@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Услуги - ElectroTech</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <a href="index.html" class="logo">ElectroTech</a>
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="index.html">Главная</a></li>
+                    <li><a href="catalog.html">Товары</a></li>
+                    <li><a href="service.html" class="active">Услуги</a></li>
+                    <li><a href="about.html">О компании</a></li>
+                </ul>
+            </nav>
+            <div class="header-icons">
+                <button class="icon-btn"><i class="fas fa-search"></i></button>
+                <button class="icon-btn"><i class="fas fa-user"></i></button>
+                <button class="icon-btn"><i class="fas fa-shopping-cart"></i></button>
+            </div>
+            <button class="burger-menu">
+                <div class="bar"></div>
+                <div class="bar"></div>
+                <div class="bar"></div>
+            </button>
+        </div>
+        <div class="nav-overlay">
+            <div class="container">
+                <button class="burger-menu">
+                    <div class="bar"></div>
+                    <div class="bar"></div>
+                    <div class="bar"></div>
+                </button>
+                <ul class="nav-menu-mobile">
+                    <li><a href="index.html">Главная</a></li>
+                    <li><a href="catalog.html">Товары</a></li>
+                    <li><a href="service.html">Услуги</a></li>
+                    <li><a href="about.html">О компании</a></li>
+                </ul>
+            </div>
+        </div>
+    </header>
+
+    <!-- Breadcrumb -->
+    <div class="container">
+        <ul style="list-style: none; padding: 10px 0; margin-bottom: 20px;">
+            <li><a href="index.html" style="color: var(--primary-color); text-decoration: none;">Главная</a></li>
+            <li style="color: var(--light-text); margin: 0 10px;">/ Услуги</li>
+        </ul>
+    </div>
+
+    <!-- Hero Services -->
+    <section class="hero-section">
+        <div class="container">
+            <div style="text-align: center; margin-bottom: 40px;">
+                <h1 class="hero-text">Профессиональные услуги по ремонту электрооборудования</h1>
+                <p style="font-size: 18px; color: var(--light-text); margin-bottom: 30px;">Быстро, качественно, гарантированно.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Grid -->
+    <section class="container">
+        <div class="products-grid">
+            <div class="service-card">
+                <img src="components/electrodvig.png" alt="Ремонт двигателей" class="service-image">
+                <div class="card-info">
+                    <h3 class="card-title">Ремонт электродвигателей</h3>
+                    <p class="card-description">Диагностика, замена подшипников, перемотка якоря.</p>
+                    <div style="margin: 15px 0;">
+                        <i class="fas fa-clock" style="color: var(--primary-color); margin-right: 5px;"></i> 1-3 дня
+                    </div>
+                    <a href="#" class="btn">Заказать</a>
+                </div>
+            </div>
+            <div class="service-card">
+                <img src="components/transformator.png" alt="Ремонт трансформаторов" class="service-image">
+                <div class="card-info">
+                    <h3 class="card-title">Ремонт трансформаторов</h3>
+                    <p class="card-description">Обслуживание силовых и измерительных трансформаторов.</p>
+                    <div style="margin: 15px 0;">
+                        <i class="fas fa-clock" style="color: var(--primary-color); margin-right: 5px;"></i> 2-5 дней
+                    </div>
+                    <a href="#" class="btn">Заказать</a>
+                </div>
+            </div>
+            <div class="service-card">
+                <img src="components/electron.png" alt="Электромонтаж" class="service-image">
+                <div class="card-info">
+                    <h3 class="card-title">Ремонт электроники</h3>
+                    <p class="card-description">Восстановление и ремонт электронных плат и компонентов.</p>
+                    <div style="margin: 15px 0;">
+                        <i class="fas fa-clock" style="color: var(--primary-color); margin-right: 5px;"></i> 1-3 дня
+                    </div>
+                    <a href="#" class="btn">Заказать</a>
+                </div>
+            </div>
+            <div class="service-card">
+                <img src="components/blokp.png" alt="Консультация" class="service-image">
+                <div class="card-info">
+                    <h3 class="card-title">Безопасность и консультации</h3>
+                    <p class="card-description">Анализ технического состояния оборудования, рекомендации по эксплуатации.</p>
+                    <div style="margin: 15px 0;">
+                        <i class="fas fa-clock" style="color: var(--primary-color); margin-right: 5px;"></i> 1-5 дней
+                    </div>
+                    <a href="#" class="btn">Заказать</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Consultation Section -->
+    <section class="consultation-section">
+        <div class="container">
+            <div class="consultation-content">
+                <h2 style="color: var(--white); margin-bottom: 15px;">Нужна консультация?</h2>
+                <p style="font-size: 18px; margin-bottom: 20px;">Наши специалисты помогут выбрать или отремонтировать оборудование. Оставьте заявку или позвоните нам.</p>
+                <a href="#" class="consultation-btn">Заказать консультацию</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <h3>ElectroTech</h3>
+                    <p class="footer-description">Профессиональный ремонт и продажа электрооборудования</p>
+                </div>
+                <div class="footer-links">
+                    <ul>
+                        <li><a href="index.html">Главная</a></li>
+                        <li><a href="catalog.html">Каталог</a></li>
+                        <li><a href="service.html">Услуги</a></li>
+                        <li><a href="about.html">О компании</a></li>
+                    </ul>
+                </div>
+                <div class="newsletter">
+                    <h4>Подпишитесь на рассылку</h4>
+                    <form class="newsletter-form">
+                        <input type="email" class="email-input" placeholder="Ваш email">
+                        <button type="submit" class="subscribe-btn">Подписаться</button>
+                    </form>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2024 ElectroTech. Все права защищены.</p>
+                <div class="social-icons">
+                    <a href="#"><i class="fab fa-facebook"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-telegram"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>

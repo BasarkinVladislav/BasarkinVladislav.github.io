@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>О компании - ElectroTech</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <a href="index.html" class="logo">ElectroTech</a>
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="index.html">Главная</a></li>
+                    <li><a href="catalog.html">Товары</a></li>
+                    <li><a href="service.html">Услуги</a></li>
+                    <li><a href="about.html" class="active">О компании</a></li>
+                </ul>
+            </nav>
+            <div class="header-icons">
+                <button class="icon-btn"><i class="fas fa-search"></i></button>
+                <button class="icon-btn"><i class="fas fa-user"></i></button>
+                <button class="icon-btn"><i class="fas fa-shopping-cart"></i></button>
+            </div>
+            <button class="burger-menu">
+                <div class="bar"></div>
+                <div class="bar"></div>
+                <div class="bar"></div>
+            </button>
+        </div>
+        <div class="nav-overlay">
+            <div class="container">
+                <button class="burger-menu">
+                    <div class="bar"></div>
+                    <div class="bar"></div>
+                    <div class="bar"></div>
+                </button>
+                <ul class="nav-menu-mobile">
+                    <li><a href="index.html">Главная</a></li>
+                    <li><a href="catalog.html">Товары</a></li>
+                    <li><a href="service.html">Услуги</a></li>
+                    <li><a href="about.html">О компании</a></li>
+                </ul>
+            </div>
+        </div>
+    </header>
+
+    <!-- Breadcrumb -->
+    <div class="container">
+        <ul style="list-style: none; padding: 10px 0; margin-bottom: 20px;">
+            <li><a href="index.html" style="color: var(--primary-color); text-decoration: none;">Главная</a></li>
+            <li style="color: var(--light-text); margin: 0 10px;">/ О компании</li>
+        </ul>
+    </div>
+
+    <!-- About Hero Section -->
+    <section class="hero-section about-hero">
+        <div class="container">
+            <div class="about-content">
+                <h1 class="hero-text">ЭлектроТехник – ваш надежный партнер в электротехнике</h1>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Text -->
+    <section class="container">
+        <div class="about-section">
+            <div class="about-text">
+                <p style="font-size: 18px; line-height: 1.8; margin-bottom: 20px;">
+                    Компания **ElectroTech** работает на рынке электрооборудования с 2010 года. Мы специализируемся на ремонте и продаже электродвигателей, трансформаторов, кабельной продукции и запасных частей.
+                </p>
+                <p style="font-size: 18px; line-height: 1.8; margin-bottom: 20px;">
+                    Наша команда состоит из опытных инженеров, электриков и экономистов, которые гарантируют высокое качество выполненных работ и индивидуальный подход к каждому клиенту.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features -->
+    <section class="container">
+        <div class="features-grid">
+            <div class="feature-card">
+                <i class="fas fa-cogs feature-icon"></i>
+                <h3 class="feature-title">Профессиональный подход</h3>
+                <p class="feature-description">Мы следим за новинками и используем только современное оборудование в ремонте.</p>
+            </div>
+            <div class="feature-card">
+                <i class="fas fa-shield-alt feature-icon"></i>
+                <h3 class="feature-title">Гарантия на работы</h3>
+                <p class="feature-description">Большинство услуг сопровождаются гарантийным обслуживанием.</p>
+            </div>
+            <div class="feature-card">
+                <i class="fas fa-truck feature-icon"></i>
+                <h3 class="feature-title">Доставка по всей России</h3>
+                <p class="feature-description">Мы доставляем продукцию в кратчайшие сроки.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Контакты -->
+    <section class="container">
+        <h2 class="section-title">Контакты</h2>
+        <div class="contact-grid">
+            <div class="number">
+                <img src="components/phone.svg" alt="Телефон" class="team-image">
+                <h3>+7 (495) 123-45-67</h3>
+            </div>
+            <div class="email">
+                <img src="components/email.svg" alt="Почта" class="team-image">
+                <h3>info@electrotech.ru</h3>
+            </div>
+            <div class="address">
+                <img src="components/address.svg" alt="Адрес" class="team-image">
+                <h3>123456, г. Москва, ул. Промышленная, д. 15, стр. 2</h3>
+            </div>
+        </div>
+    </section>
+
+    <!-- Consultation Section -->
+    <section class="consultation-section">
+        <div class="container">
+            <div class="consultation-content">
+                <div class="consultation-text">
+                    <h2>Оставьте заявку и получите бесплатную консультацию</h2>
+                    <p>Наши специалисты свяжутся с вами в течение рабочего дня и ответят на все вопросы.</p>
+                </div>
+                <div class="consultation-form">
+                    <form>
+                        <input type="text" placeholder="Ваше имя" class="form-input" required>
+                        <input type="tel" placeholder="Телефон" class="form-input" required>
+                        <input type="email" placeholder="Email" class="form-input">
+                        <textarea placeholder="Ваш запрос" class="form-textarea" rows="4" required></textarea>
+                        <button type="submit" class="btn">Отправить заявку</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+	
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <h3>ElectroTech</h3>
+                    <p class="footer-description">Профессиональный ремонт и продажа электрооборудования</p>
+                </div>
+                <div class="footer-links">
+                    <ul>
+                        <li><a href="index.html">Главная</a></li>
+                        <li><a href="catalog.html">Каталог</a></li>
+                        <li><a href="service.html">Услуги</a></li>
+                        <li><a href="about.html">О компании</a></li>
+                    </ul>
+                </div>
+                <div class="newsletter">
+                    <h4>Подпишитесь на рассылку</h4>
+                    <form class="newsletter-form">
+                        <input type="email" class="email-input" placeholder="Ваш email">
+                        <button type="submit" class="subscribe-btn">Подписаться</button>
+                    </form>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2024 ElectroTech. Все права защищены.</p>
+                <div class="social-icons">
+                    <a href="#"><i class="fab fa-facebook"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-telegram"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script>
+        const burgerMenu = document.querySelector('.burger-menu');
+        const navOverlay = document.querySelector('.nav-overlay');
+
+        burgerMenu.addEventListener('click', () => {
+            navOverlay.classList.toggle('active');
+        });
+
+        document.querySelectorAll('.nav-menu-mobile li a').forEach(link => {
+            link.addEventListener('click', () => {
+                navOverlay.classList.remove('active');
+            });
+        });
+    </script>
+</body>
+</html>
